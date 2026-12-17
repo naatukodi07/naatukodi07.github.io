@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.naatukodi07.fittrackpro",
+        "sha256_cert_fingerprints": ["73:D5:EF:E0:E6:6D:BB:21:5B:95:3A:AE:56:36:51:1B:BD:90:31:56:3E:8B:72:65:FA:F5:42:A0:EE:0A:EE:2F"]
+      }
+    }]
